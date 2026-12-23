@@ -19,6 +19,19 @@
   <a href="https://shivanshbansal.is-a.dev"><b>Portfolio</b></a> &nbsp;◆&nbsp; <a href="https://shivanshbansal.is-a.dev/Shivansh-Bansal-Resume.pdf"><b>Resume</b></a> &nbsp;◆&nbsp; <a href="https://linkedin.com/in/whyshivanshbansal"><b>LinkedIn</b></a> &nbsp;◆&nbsp; <a href="mailto:shivanshbansal@myself.com"><b>Email</b></a>
 </p>
 
+<a href="https://shivanshbansal.is-a.dev">
+  <picture>
+    <source media="(prefers-color-scheme: dark) and (max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/tree-still-dark-phone.webp">
+    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/tree-dark-phone.webp">
+    <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/tree-still-dark.webp">
+    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/tree-still-light-phone.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/tree-dark.webp">
+    <source media="(max-width: 600px)" srcset="assets/tree-light-phone.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/tree-still-light.webp">
+    <img src="assets/tree-light.webp" width="100%" alt="What I build. AI products: InternCell and price prediction. Web platforms: GlassMax, Snorvet and VK Industries. Automation: Shorts Factory and TempMaker.">
+  </picture>
+</a>
+
 <a href="https://interncell.com">
   <picture>
     <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/interncell-dark-phone.webp">
@@ -28,7 +41,20 @@
   </picture>
 </a>
 
-<p align="center"><i>A Postgres email outbox with row leases and <code>SKIP LOCKED</code>, three queries for the whole roster instead of two or three per student, and 321 unit and UI tests on every push.</i></p>
+<p align="center"><i>Three queries for the whole roster instead of two or three per student, and 321 unit and UI tests on every push.</i></p>
+
+<a href="https://interncell.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark) and (max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/under-still-dark-phone.webp">
+    <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/under-dark-phone.webp">
+    <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/under-still-dark.webp">
+    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/under-still-light-phone.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/under-dark.webp">
+    <source media="(max-width: 600px)" srcset="assets/under-light-phone.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/under-still-light.webp">
+    <img src="assets/under-light.webp" width="100%" alt="How InternCell works. The learner gets a weekly brief, builds and submits, a person reviews it, and it becomes a public record. Under the hood, the Next.js app queues each email as a row in a Postgres outbox, and a worker claims it with a row lease and SKIP LOCKED before sending.">
+  </picture>
+</a>
 
 <a href="https://shivanshbansal.is-a.dev/#shorts-factory">
   <picture>
