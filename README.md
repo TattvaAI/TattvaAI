@@ -1,55 +1,61 @@
 <a href="https://shivanshbansal.is-a.dev">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
-    <img src="assets/banner-light.webp" width="100%" alt="Shivansh Bansal. AI products, web platforms and automation. A chessboard set up for a game.">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/hero-phone-still.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-wide-still.webp">
+    <source media="(max-width: 600px)" srcset="assets/hero-phone.webp">
+    <img src="assets/hero-wide.webp" width="100%" alt="Shivansh Bansal. I build AI products, web platforms and automation. A 3D chessboard plays the last moves of a game, ending in checkmate.">
   </picture>
 </a>
 
 I'm a full-stack and AI engineer in Ambala, India. I founded [InternCell](https://interncell.com), and I'm studying for a BS in Data Science at IIT Madras.
 
-**[Portfolio](https://shivanshbansal.is-a.dev)** (you can play chess against it) · **[Resume](https://shivanshbansal.is-a.dev/Shivansh-Bansal-Resume.pdf)** · **[LinkedIn](https://linkedin.com/in/whyshivanshbansal)** · **[Email](mailto:shivanshbansal@myself.com)**
+**[Portfolio](https://shivanshbansal.is-a.dev)** · **[Resume](https://shivanshbansal.is-a.dev/Shivansh-Bansal-Resume.pdf)** · **[LinkedIn](https://linkedin.com/in/whyshivanshbansal)** · **[Email](mailto:shivanshbansal@myself.com)**
 
 ## What I've built
 
-### ♚ [InternCell](https://interncell.com)
+<a href="https://interncell.com">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/interncell-phone.webp">
+    <img src="assets/interncell.webp" width="100%" alt="InternCell, my company: a six-week applied AI program for undergraduates where every week ends in a project that a person reviews. Next.js, TypeScript, PostgreSQL, Playwright.">
+  </picture>
+</a>
 
-<a href="https://interncell.com"><img src="assets/interncell.webp" width="420" align="right" alt="InternCell home page"></a>
+Under the hood: a Postgres email outbox with row leases and `SKIP LOCKED`, three queries for the whole roster instead of two or three per student, and 321 unit and UI tests on every push.
 
-A six-week applied AI program for undergraduates. Every week ends in a project that a person reviews.
+<a href="https://shivanshbansal.is-a.dev/#shorts-factory">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/shorts-phone.webp">
+    <img src="assets/shorts.webp" width="100%" alt="Shorts Factory: its first 36 videos passed 167,000 views in 13 days. It finds topics, renders videos in code, checks the facts, publishes, then learns what to make next. Python, GitHub Actions, Whisper, NVIDIA NIM.">
+  </picture>
+</a>
 
-- A Postgres email outbox with row leases and `SKIP LOCKED`, so two workers never send the same message
-- Three queries for the whole roster, where there used to be two or three per student
-- 321 unit and UI tests on every push
+It picks formats with Thompson sampling, and a quality gate blocks videos with unsourced facts or unclear speech. The code is private.
 
-`Next.js` `TypeScript` `PostgreSQL` `Drizzle` `Playwright`
+<a href="https://shivanshbansal.is-a.dev/#websites">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/websites-phone.webp">
+    <img src="assets/websites.webp" width="100%" alt="Client websites: designed, built and launched for GlassMax, Snorvet and VK Industries. Next.js, TypeScript, Firebase.">
+  </picture>
+</a>
 
-<br clear="both">
+See them live: [GlassMax](https://glassmax.in) (laboratory glassware, since 1976) · [Snorvet](https://snorvet.com) (supplements and animal healthcare) · [VK Industries](https://vkindustrieskuk.web.app/) (DIN rails and electrical boxes)
 
-### ♛ Shorts Factory
+<a href="https://github.com/TattvaAI/tempmaker">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/tempmaker-phone.webp">
+    <img src="assets/tempmaker.webp" width="100%" alt="TempMaker: turns a finished video into a template you can edit. It finds the scenes, reads the text, then paints it out of every frame. Python, Swift, OpenCV, Flask.">
+  </picture>
+</a>
 
-A system that finds topics, renders videos in code, checks them, publishes them and learns what to make next. Its first 36 videos passed **167,000 views in 13 days**. It picks formats with Thompson sampling, and a quality gate blocks videos with unsourced facts or unclear speech.
-
-`Python` `GitHub Actions` `Whisper` `NVIDIA NIM`
-
-### ♝ [TempMaker](https://github.com/TattvaAI/tempmaker)
-
-Turns a finished video into a template you can edit. It finds the scenes, reads the text with Apple Vision, then paints the old text out of every frame across all CPU cores.
-
-`Python` `Swift` `OpenCV` `Flask`
-
-### ♞ Workspace price prediction
-
-My machine learning project at IIT Madras: sorting 279,746 listings into four price tiers. Macro F1 of **0.70**, against 0.66 for logistic regression. I held out whole operators, so the model couldn't score well by recognising ones it had already seen.
-
-`LightGBM` `scikit-learn`
-
-### ♜ Client websites
-
-| [GlassMax](https://glassmax.in) | [Snorvet](https://snorvet.com) | [VK Industries](https://vkindustrieskuk.web.app/) |
-| :---: | :---: | :---: |
-| <a href="https://glassmax.in"><img src="assets/glassmax.webp" alt="GlassMax home page"></a> | <a href="https://snorvet.com"><img src="assets/snorvet.webp" alt="Snorvet home page"></a> | <a href="https://vkindustrieskuk.web.app/"><img src="assets/vk-industries.webp" alt="VK Industries home page"></a> |
-| Laboratory glassware, since 1976 | Supplements and animal healthcare | DIN rails and electrical boxes |
+<a href="https://shivanshbansal.is-a.dev/#price-prediction">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/prices-phone.webp">
+    <img src="assets/prices.webp" width="100%" alt="Workspace price prediction: sorts 279,746 listings into four price tiers. Macro F1 on unseen operators: 0.70 with LightGBM, 0.66 with logistic regression.">
+  </picture>
+</a>
 
 ## Your move
 
 I'm open to internships, engineering roles and client projects. [Tell me what you need built.](mailto:shivanshbansal@myself.com)
+
+<sub>The board at the top is playing the end of Paul Morphy's "Opera Game", Paris, 1858.</sub>
